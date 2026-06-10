@@ -60,7 +60,7 @@ of homes. This project analyzes a village-level severity index across
 
 ```
 nepal-earthquake-analysis/
-├── nepal_earthquake.ipynb         # Main analysis notebook
+├── nepal_earthquake_analysis.ipynb         # Main analysis notebook
 ├── README.md
 ├── images/
 │   ├── top15_districts.png
