@@ -160,7 +160,7 @@ AI was used as a learning tool, not a replacement for thinking.
 ## Author
 
 **Sworup Dhungana**
-Aspiring Data Analyst | Kathmandu, Nepal
+Data Analyst | Kathmandu, Nepal
 GitHub: (https://github.com/sworup-D)
 
 ---
